@@ -1,0 +1,162 @@
+/* Reset bàsic per eliminar marges i padding per defecte i usar box-sizing border-box */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estil general del cos de la pàgina */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    padding: 20px;
+}
+
+/* Estil general dels enllaços */
+a {
+    text-decoration: none;
+    color: #0077cc;
+}
+
+a:hover {
+    color: #005fa3;
+}
+
+/* Barra de navegació amb espai entre elements i estil de fons i ombra */
+.navbar {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    background-color: #fff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+    font-weight: 600;
+}
+
+/* Missatges informatius amb fons clar i barra lateral de color */
+.msg {
+    padding: 12px 15px;
+    background-color: #e0f7fa;
+    border-left: 4px solid #00acc1;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+/* Taules amb estil net, fons blanc i ombra */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+th, td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+/* Capçalera de taula amb fons de color i text blanc */
+th {
+    background-color: #00acc1;
+    color: white;
+}
+
+/* Canvi de color de fila en passar el cursor */
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Text petit i gris */
+.small {
+    font-size: 0.85em;
+    color: #666;
+}
+
+/* Contenidor per cartes d'estadístiques amb flexbox i espai entre cartes */
+.stat-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+/* Estil de cada carta d'estadística */
+.stat-card {
+    flex: 1;
+    min-width: 150px;
+    padding: 15px;
+    background-color: #fff;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.stat-card h3 {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+    color: #0077cc;
+}
+
+.stat-card .number {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Estil de formularis: labels, inputs i botons */
+form label {
+    display: block;
+    margin: 8px 0;
+}
+
+form input, form button {
+    padding: 6px 10px;
+    margin-top: 4px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Botons amb color de fons i canvi al passar el cursor */
+form button {
+    background-color: #00acc1;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+form button:hover {
+    background-color: #007c91;
+}
+
+/* Llistes sense punts amb estil de grup */
+ul.list-group {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+ul.list-group li {
+    padding: 8px 12px;
+    background-color: #fff;
+    margin-bottom: 5px;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Peu de pàgina amb text centrat i color clar */
+footer {
+    margin-top: 30px;
+    text-align: center;
+    color: #888;
+    font-size: 0.85em;
+}
